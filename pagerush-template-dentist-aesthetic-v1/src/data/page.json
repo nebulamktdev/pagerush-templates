@@ -1,0 +1,197 @@
+{
+  "brand": {
+    "name": "Clínica Aurora Odonto",
+    "logoText": "Aurora",
+    "logoSub": "Odonto"
+  },
+  "seo": {
+    "title": "Clínica Aurora Odonto — Implantes e Estética Avançada",
+    "description": "Especialistas em implantes e reabilitação oral. Tecnologia 3D, cuidado humanizado e mais de 5.000 pacientes transformados."
+  },
+  "theme": {
+    "defaultAccent": "blue",
+    "font": "modern"
+  },
+  "nav": {
+    "links": [
+      { "label": "Diferenciais", "href": "#diferenciais" },
+      { "label": "Resultados", "href": "#resultados" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "ctaLabel": "Agendar avaliação"
+  },
+  "hero": {
+    "eyebrow": "Implantes e Estética Avançada",
+    "title": "Recupere seu sorriso com segurança",
+    "subtitle": "Especialistas em implantes e reabilitação oral. Tecnologia de ponta, resultado duradouro e cuidado humanizado em cada consulta.",
+    "microcopy": "⭐ Avaliação sem compromisso",
+    "primaryCta": "Agendar avaliação gratuita",
+    "secondaryCta": "Falar no WhatsApp",
+    "image": "/images/hero-placeholder.png",
+    "stats": [
+      { "value": "5.000+", "label": "Pacientes" },
+      { "value": "15+", "label": "Anos" },
+      { "value": "4.9", "label": "Avaliação" }
+    ],
+    "chips": [
+      { "icon": "ShieldCheck", "text": "Especialistas em implantes" },
+      { "icon": "Sparkles", "text": "Tecnologia 3D" },
+      { "icon": "Clock", "text": "Atendimento rápido" }
+    ]
+  },
+  "whyChoose": {
+    "id": "diferenciais",
+    "kicker": "Por que escolher",
+    "title": "Clínica Aurora Odonto?",
+    "subtitle": "Experiência, tecnologia e cuidado humano para você recuperar seu sorriso com tranquilidade.",
+    "highlights": [
+      {
+        "icon": "ShieldCheck",
+        "title": "Especialistas focados",
+        "text": "Equipe dedicada a implantes e reabilitação oral, com protocolos clínicos de alta precisão."
+      },
+      {
+        "icon": "ScanFace",
+        "title": "Planejamento digital",
+        "text": "Avaliação com tecnologia 3D para mais previsibilidade e segurança no resultado."
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Atendimento humanizado",
+        "text": "Acompanhamento próximo em cada etapa do tratamento, do diagnóstico à finalização."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Estética natural",
+        "text": "Resultados pensados para ficar bonito, funcional e duradouro no seu sorriso."
+      }
+    ],
+    "trustLine": "+5.000 pacientes atendidos com segurança",
+    "cta": {
+      "label": "Agendar avaliação agora",
+      "whatsappMessage": "Olá! Quero agendar uma avaliação na Clínica Aurora Odonto."
+    }
+  },
+  "socialProof": {
+    "id": "resultados",
+    "kicker": "Resultados reais",
+    "title": "Sorrisos renovados com confiança",
+    "subtitle": "Histórias reais de pacientes que voltaram a sorrir com segurança, conforto e estética natural.",
+    "gallery": [
+      { "src": "/images/patients/patient-1.webp", "alt": "Paciente sorrindo 1" },
+      { "src": "/images/patients/Gemini_Generated_Image_gxcv5tgxcv5tgxcv.png", "alt": "Paciente sorrindo 2" },
+      { "src": "/images/patients/Gemini_Generated_Image_c06cxnc06cxnc06c.png", "alt": "Paciente sorrindo 3" },
+      { "src": "/images/patients/Gemini_Generated_Image_4vqgoe4vqgoe4vqg.png", "alt": "Paciente sorrindo 4" },
+      { "src": "/images/patients/Gemini_Generated_Image_btsi6btsi6btsi6b.png", "alt": "Paciente sorrindo 5" },
+      { "src": "/images/patients/Gemini_Generated_Image_cpmcc9cpmcc9cpmc.png", "alt": "Paciente sorrindo 6" }
+    ],
+    "testimonials": [
+      {
+        "name": "Maria N.",
+        "role": "Aposentada",
+        "rating": 5,
+        "text": "Voltei a sorrir sem medo. Atendimento impecável do início ao fim."
+      },
+      {
+        "name": "Jorge B.",
+        "role": "Empreendedor",
+        "rating": 5,
+        "text": "Muito profissional. Explicaram tudo e o resultado ficou natural."
+      },
+      {
+        "name": "Sirlei K.",
+        "role": "Dona de casa",
+        "rating": 5,
+        "text": "Equipe atenciosa e estrutura moderna. Recomendo de olhos fechados."
+      }
+    ],
+    "cta": {
+      "label": "Quero minha avaliação",
+      "whatsappMessage": "Olá! Quero agendar uma avaliação na Clínica Aurora Odonto."
+    }
+  },
+  "faq": {
+    "id": "faq",
+    "kicker": "Dúvidas comuns",
+    "title": "Perguntas frequentes",
+    "subtitle": "Respostas diretas para você tomar uma decisão com tranquilidade.",
+    "items": [
+      {
+        "q": "Implante é muito caro?",
+        "a": "O valor varia conforme o caso e o tipo de tratamento. Na avaliação, explicamos opções e formas de pagamento para caber no seu momento."
+      },
+      {
+        "q": "Dói fazer implante?",
+        "a": "O procedimento é feito com anestesia e técnicas modernas. A recuperação costuma ser tranquila e acompanhada de perto pela equipe."
+      },
+      {
+        "q": "Qual a idade mínima e máxima para fazer?",
+        "a": "A indicação depende da saúde bucal e geral. Avaliamos cada paciente de forma individual, sem restrição por idade."
+      },
+      {
+        "q": "Precisa fazer exames?",
+        "a": "Sim. Geralmente pedimos exames e, quando necessário, imagem para planejar com segurança e previsibilidade."
+      },
+      {
+        "q": "Em quanto tempo vejo resultado?",
+        "a": "Depende do seu caso. Em muitos casos é possível planejar etapas rápidas com resultado progressivo e estético desde o início."
+      }
+    ],
+    "cta": {
+      "label": "Agendar avaliação",
+      "whatsappMessage": "Olá! Quero tirar dúvidas e agendar uma avaliação na Clínica Aurora Odonto."
+    }
+  },
+  "finalCta": {
+    "id": "agendar",
+    "kicker": "Dê o primeiro passo",
+    "title": "Seu sorriso transforma tudo",
+    "subtitle": "Agende agora sua avaliação gratuita e descubra o melhor tratamento para o seu caso — sem compromisso.",
+    "primaryCta": {
+      "label": "Agendar avaliação gratuita",
+      "whatsappMessage": "Olá! Quero agendar minha avaliação gratuita na Clínica Aurora Odonto."
+    },
+    "secondaryCta": {
+      "label": "Falar no WhatsApp",
+      "whatsappMessage": "Olá! Quero conversar sobre tratamentos na Clínica Aurora Odonto."
+    }
+  },
+  "footer": {
+    "brand": {
+      "name": "Clínica Aurora Odonto",
+      "description": "Implantes e estética avançada com atendimento humanizado e planejamento digital."
+    },
+    "quickLinks": [
+      { "label": "Diferenciais", "href": "#diferenciais" },
+      { "label": "Resultados", "href": "#resultados" },
+      { "label": "FAQ", "href": "#faq" },
+      { "label": "Agendar", "href": "#agendar" }
+    ],
+    "units": [
+      {
+        "name": "Unidade Centro",
+        "address": "Av. das Palmeiras, 1200 — Centro",
+        "city": "Curitiba/PR",
+        "hours": "Seg–Sex: 08:00–18:00"
+      },
+      {
+        "name": "Unidade Jardim",
+        "address": "Rua do Sol, 455 — Jardim Aurora",
+        "city": "São José dos Pinhais/PR",
+        "hours": "Seg–Sex: 09:00–19:00"
+      }
+    ],
+    "contact": {
+      "whatsapp": "+55 41 99999-1111",
+      "email": "contato@auroraodonto.com"
+    },
+    "bottom": {
+      "copyright": "© {year} Clínica Aurora Odonto. Todos os direitos reservados.",
+      "backToTopLabel": "Voltar ao topo"
+    }
+  },
+  "contact": {
+    "whatsapp": "5511999999999",
+    "message": "Olá! Vim pelo site e gostaria de agendar uma avaliação gratuita."
+  }
+}
